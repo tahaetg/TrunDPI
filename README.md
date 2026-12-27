@@ -17,6 +17,12 @@ TrunDPI, internet sağlayıcınızın DPI (derin paket inceleme) yöntemiyle eng
 - IPv6 desteklenmez. QUIC (UDP 443) engellenir.
 - **Anti-cheat kullanan oyunlar:** TrunDPI, ağ paketlerini düzenlemek için WinDivert adlı bir sürücü kullanır. FACEIT AC ve Riot Vanguard gibi anti-cheat sistemleri bu tür sürücülere izin vermeyebilir; oyun açılmayabilir veya bağlantınız kesilebilir. Bu oyunları açmadan önce "T" ikonu > **Çıkış** ile programı tamamen kapatın. "Duraklat" yeterli değildir, çünkü sürücü yüklü kalır. Oyundan sonra programı yeniden açabilirsiniz.
 - **Vanguard kullanıyorsanız:** Vanguard bilgisayar açılırken başlar. Sorun yaşarsanız TrunDPI'de "Windows ile Başlat" seçeneğini kapatıp programı yalnızca ihtiyaç duyduğunuzda açın.
+## Kaldırma
+1. "T" ikonu > **Windows ile Başlat** işaretliyse tikini kaldırın.
+2. "T" ikonu > **Çıkış** ile programı kapatın.
+3. Zip'i çıkardığınız klasörü, varsa `C:\Program Files\TrunDPI` klasörünü ve `%APPDATA%\TrunDPI` klasörünü silin.
+
+Dosya kullanımda uyarısı alırsanız bilgisayarı yeniden başlatıp tekrar deneyin.
 
 ## Lisans
 TrunDPI © 2026 Muhammed Taha Ertuğrul. Tüm hakları saklıdır.

@@ -2,6 +2,8 @@
 
 Windows 10/11 (64 bit) için hafif, VPN'siz DPI aşma aracı.
 
+TrunDPI, internet sağlayıcınızın DPI (derin paket inceleme) yöntemiyle engellediği sitelere erişmenize yardımcı olur. VPN değildir: IP adresinizi değiştirmez ve sizi gizlemez.
+
 ## Kurulum
 1. **Releases** bölümünden `TrunDPI.zip` dosyasını indirin.
 2. Tüm dosyaları aynı klasöre çıkarın.

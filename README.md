@@ -7,8 +7,9 @@ TrunDPI, internet sağlayıcınızın DPI (derin paket inceleme) yöntemiyle eng
 ## Kurulum
 1. **Releases** bölümünden `TrunDPI.zip` dosyasını indirin.
 2. Tüm dosyaları aynı klasöre çıkarın.
-3. `TrunDPI.exe` dosyasını açıp yönetici iznini onaylayın.
-4. Siteler açılmazsa "T" ikonu > Mod Seç menüsünden diğer modları deneyin.
+3. `TrunDPI.exe` dosyasını açıp yönetici iznini onaylayın. Program pencere açmaz, arka planda çalışır.
+4. Sağ altta, saatin yanındaki **"T"** ikonunu bulun. Görünmüyorsa **^** (gizli simgeleri göster) okuna tıklayın; ikon orada olabilir. Hep görünmesini isterseniz ikonu görev çubuğuna sürükleyin.
+5. Siteler açılmazsa "T" ikonu > **Mod Seç** menüsünden diğer modları deneyin.
 
 ## Bilinmesi gerekenler
 - Exe imzasızdır, SmartScreen uyarı verebilir.
